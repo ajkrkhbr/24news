@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ajkrkhbr24news.abir-pbc.workers.dev/sitemap.xml
