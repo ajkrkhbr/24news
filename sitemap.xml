@@ -1,56 +1,45 @@
+
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
-        xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+
   <url>
     <loc>https://ajkrkhbr.github.io/24news/</loc>
-    <lastmod>2026-12-31</lastmod>
   </url>
+
   <url>
     <loc>https://ajkrkhbr.github.io/24news/selena-gomez-motherhood-remarks-taylor-swift-godmother-pact.html</loc>
     <lastmod>2026-12-30</lastmod>
-    <news:news>
-      <news:publication>
-        <news:name>ajkrkhbr 24 News</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-30T13:10:00+06:00</news:publication_date>
-      <news:title>Selena Gomez's Baby Remarks Resurface Amid Taylor Swift Pact Rumors</news:title>
-    </news:news>
   </url>
+
   <url>
     <loc>https://ajkrkhbr.github.io/24news/top-20-highest-grossing-hollywood-movies-2026.html</loc>
     <lastmod>2026-12-31</lastmod>
-    <news:news>
-      <news:publication>
-        <news:name>ajkrkhbr 24 News</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-31T08:38:00+06:00</news:publication_date>
-      <news:title>Top 20 Highest-Grossing Hollywood Movies of 2026: Full Box Office List</news:title>
-    </news:news>
   </url>
+
   <url>
     <loc>https://ajkrkhbr.github.io/24news/monica-lewinsky-reflects-28-years-clinton-scandal-dark-moments.html</loc>
     <lastmod>2026-12-31</lastmod>
-    <news:news>
-      <news:publication>
-        <news:name>ajkrkhbr 24 News</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-31T11:50:00+06:00</news:publication_date>
-      <news:title>Monica Lewinsky Gets Raw About Dark Moments 28 Years Later</news:title>
-    </news:news>
   </url>
+
   <url>
     <loc>https://ajkrkhbr.github.io/24news/miiya-frat-closet-story-viral.html</loc>
     <lastmod>2026-12-31</lastmod>
-    <news:news>
-      <news:publication>
-        <news:name>ajkrkhbr 24 News</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-31T12:54:00+06:00</news:publication_date>
-      <news:title>OnlyFans Star Miiya's Frat Closet Story Goes Viral Again</news:title>
-    </news:news>
   </url>
+
+  <url>
+    <loc>https://ajkrkhbr.github.io/24news/about.html</loc>
+  </url>
+
+  <url>
+    <loc>https://ajkrkhbr.github.io/24news/contact.html</loc>
+  </url>
+
+  <url>
+    <loc>https://ajkrkhbr.github.io/24news/privacy.html</loc>
+  </url>
+
+  <url>
+    <loc>https://ajkrkhbr.github.io/24news/disclaimer.html</loc>
+  </url>
+
 </urlset>
