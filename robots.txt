@@ -2,4 +2,4 @@ User-agent: *
 Allow: /
 
 Sitemap: https://ajkrkhbr.github.io/24news/sitemap.xml
-Sitemap: https://ajkrkhbr.github.io/24news/news-sitemap.xml
+
